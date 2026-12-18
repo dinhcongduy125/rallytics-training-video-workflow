@@ -1,7 +1,5 @@
 # Đặt tên bài tập (founder duyệt 2026-12-18)
 
-Founder: "tấn chùng là gì trời, cái nào giữ tiếng Anh được thì giữ đi."
-
 1. **Tên bài là tên tiếng Anh chuẩn** mà người tập vẫn gọi và tìm được trên mạng, dùng chung cho cả tiếng Việt và tiếng Anh, tối đa ba chữ. Không dịch tên bài.
 2. **Dưới tên là một dòng tiếng Việt thường** (tiếng Anh ở bản en): làm gì, được gì trên sân.
 3. **Không dùng chữ tự chế** ("tấn", "chùng", "giáp gối", "mở háng", "ma trận", "lò xo") và không ghép nửa Việt nửa Anh trong tên. Tên tiếng Anh cũng không tự chế ("Achilles Pogo", "Cossack Glide").
