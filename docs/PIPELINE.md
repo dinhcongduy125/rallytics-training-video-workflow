@@ -22,7 +22,7 @@ Nguyên nhân, theo thứ tự nặng nhẹ:
 ## Bảy bước, mỗi bước một cửa
 | # | Ai | Làm ra | Cửa duyệt (ai ký, kiểm gì) |
 |---|---|---|---|
-| 1 | **Chuyên gia thể lực** (`sport-conditioning-coach`) | **Phiếu bài tập**: mục đích, tư thế đầu và cuối, nhịp từng lần, 3 đến 5 điểm phải thấy, lỗi không được có, bên nào, liều theo ba cấp, bản dễ hơn, khi nào dừng | Huấn luyện viên duyệt lại như một lượt độc lập, đối chiếu từng mục với tài liệu chuyên môn và ghi nguồn (founder giao quyền này ngày 18/12: "cho hlv duyệt đi"). Trước khi phát hành rộng: một huấn luyện viên thật xem các phiếu |
+| 1 | **Chuyên gia thể lực** (`sport-conditioning-coach`) | **Phiếu bài tập**: mục đích, tư thế đầu và cuối, nhịp từng lần, 3 đến 5 điểm phải thấy, lỗi không được có, bên nào, liều theo ba cấp, bản dễ hơn, khi nào dừng | Huấn luyện viên duyệt lại như một lượt độc lập, đối chiếu từng mục với tài liệu chuyên môn và ghi nguồn. Trước khi phát hành rộng: một huấn luyện viên thật xem các phiếu |
 | 2 | **Người làm nội dung** (`workout-content-developer`, dùng số liệu của `workout-video-researcher`) | **Kịch bản clip**: từng giây thấy gì, góc máy nào để thấy được các điểm của phiếu, clip dài bao nhiêu cho khớp nhịp, cảnh cận, chữ dẫn, nhạc, rung | Chuyên gia ký: kịch bản không làm sai hay che mất động tác |
 | 3 | **Thiết kế** (`senior-product-designer`) | **Ảnh tư thế chính** (đầu, giữa, cuối) và bố cục màn hình quanh chúng | Chuyên gia chấm từng ảnh theo các điểm của phiếu. Ảnh rẻ hơn video nhiều, nên sai phải bị bắt ở đây |
 | 4 | **Tạo video AI** (Kling) | Clip dựng từ các ảnh đã duyệt, tốc độ thật | Chuyên gia chấm **từng khung hình** (cắt 12 khung như bảng trên): mỗi điểm của phiếu đạt hay không. Một điểm không đạt là làm lại, không có "gần đúng" |

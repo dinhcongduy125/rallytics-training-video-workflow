@@ -2,7 +2,7 @@
 
 | Bước | Ai ký | Ngày | Kết quả |
 |---|---|---|---|
-| 1. Phiếu bài tập | `sport-conditioning-coach` (founder giao: "cho hlv duyệt đi") | 2026-12-18 | **Đạt sau khi sửa hai chỗ** (dưới) |
+| 1. Phiếu bài tập | `sport-conditioning-coach` | 2026-12-18 | **Đạt sau khi sửa hai chỗ** (dưới) |
 | 2. Kịch bản clip | `sport-conditioning-coach` | 2026-12-18 | **Đạt, kèm ba ghi chú** (dưới) |
 | 3. Ảnh tư thế | `sport-conditioning-coach` | | Chưa có ảnh |
 | 4. Video AI | `sport-conditioning-coach` | | Chưa có clip mới. Clip cũ: không đạt A, C |
@@ -31,3 +31,18 @@ Duyệt lại như một lượt độc lập: đối chiếu từng mục của
 **Kết luận của huấn luyện viên:** phiếu đạt, dùng được cho bước 2 đến 4. Kịch bản bước 2 không phải đổi, trừ chữ dẫn nhắc gối đúng lúc nhón gót.
 
 **Giới hạn:** người duyệt là vai chuyên gia AI đối chiếu với tài liệu, không phải huấn luyện viên có chứng chỉ. Các nguồn trên là trang hướng dẫn của giới vật lý trị liệu và huấn luyện, không phải thử nghiệm. Trước khi phát hành rộng vẫn nên có một người thật xem.
+
+## Thử bước 4 trên Google Flow (2026-12-18), lần 1
+Dựng thẳng từ lời mô tả theo kịch bản (chưa có ảnh tư thế làm mốc), mô hình "Omni 1.2 Flash", **12 credit** trong gói Google sẵn có, khoảng một phút. Clip 720×1280, dài 4 giây. Chấm trên 8 khung hình phóng to vùng chân (0,1 đến 4,0 giây):
+
+| Điểm của phiếu | Kết quả |
+|---|---|
+| A. Hông không lên xuống | **Đạt**: giữ thấp suốt clip |
+| B. Gối không đổ vào trong | Chưa chấm được (cần góc chính diện) |
+| C. Gót chân trước rời sàn, mũi chân trên thảm | **Đạt một phần**: gót nhấc ở khoảng giây 1,9 đến 2,5 rồi hạ; chỉ giữ khoảng 1 giây thay vì 3 |
+| D. Thân thẳng | **Đạt** |
+| E. Hai chân trong thảm | **Đạt** |
+
+Chưa đạt để vào app: clip 4 giây (kịch bản cần 6), thời gian giữ gót ngắn, chưa kiểm khung đầu và cuối có nối vòng được không, quần có hình giống logo một hãng thể thao (phải bỏ), và chưa xem ở cỡ đầy đủ. Chưa kiểm điều khoản dùng thương mại của Flow.
+
+**Nhận xét:** ngay lần đầu, không cần ảnh mốc, Flow đã ra đúng ý chính của bài (giữ yên, chỉ gót chuyển động), điều mà clip Kling cũ không làm được. Đáng thử tiếp: thêm "no logos", yêu cầu giữ gót lâu hơn, và nối dài lên 6 đến 8 giây.
