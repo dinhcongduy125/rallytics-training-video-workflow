@@ -2,7 +2,7 @@
 
 How [Rallytics](https://rallytics-app.web.app), a badminton app, makes short follow-along workout videos with AI video generation, without letting the AI invent the exercise.
 
-**Status: work in progress.** The pipeline below was written on 18 December 2026, after a review found that none of our first five AI-generated drill clips fully matched the drill it was meant to show. No clip has passed gate 4 yet. This repository shows the process and its working papers, not finished results. Most documents are in Vietnamese, as written.
+**Status: work in progress.** The pipeline below was written on 18 December 2026, after a review found that none of our first five AI-generated drill clips fully matched the drill it was meant to show. One drill (Lunge Hold) has passed gates 1 and 2; no clip has passed gate 4 yet. This repository shows the process and its working papers, not finished results. Most documents are in Vietnamese, as written.
 
 ## The idea
 
@@ -25,7 +25,8 @@ A clip without a signed review at gate 4 does not go into the app.
 ## What is here
 
 - `docs/PIPELINE.md`: the pipeline, and the frame-by-frame findings that led to it.
-- `drills/iso-lunge-heel/card.md`: the first drill card (step 1).
+- `drills/iso-lunge-heel/`: the first drill through the gates: `card.md` (step 1), `script.md` (step 2), `review.md` (who signed what, with sources).
+- `docs/NAMING.md`: how drills are named (standard English names, no invented words).
 - `docs/01-dose-review.md`: why "10 sets of 45 s for every drill" was wrong, and doses by drill type.
 - `docs/02-experience-review.md`: the six tests for whether a workout is worth watching and following.
 - `docs/03-series-design.md`: design of a multi-drill episode and a four-week series.

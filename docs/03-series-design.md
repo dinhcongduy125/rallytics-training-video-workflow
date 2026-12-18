@@ -20,18 +20,18 @@ Tập mẫu **"Chân vững · Tập 1"**, cấp Chuẩn, khoảng 10 phút, dù
 
 | Chặng | Động tác | Liều | Dài |
 |---|---|---|---|
-| Làm nóng | Trượt ngang thấp, biên độ nhỏ | 1 × 30 giây | 0:40 |
-| Làm nóng | Tấn chùng nông, mỗi chân | 2 × 15 giây | 0:40 |
-| Làm nóng | Bật cóc thấp | 1 × 10 giây | 0:20 |
-| Nhanh | Bật cóc tách bước | 3 × 10 giây, nghỉ 20 | 1:30 |
-| Nhanh | Bật ngang giữ vững | 2 × 20 giây, nghỉ 30 | 1:40 |
-| Mạnh | Tấn chùng nhón gót, xen kẽ hai chân | 4 × 30 giây, 15 giây đổi chân | 3:00 |
-| Mạnh | Ngồi tựa tường nhón gót | 1 × 30 giây, nghỉ 30 | 1:00 |
-| Thả lỏng | Trượt ngang thấp, chậm | 2 × 30 giây, nghỉ 15 | 1:30 |
+| Làm nóng | Cossack Squat, biên độ nhỏ | 1 × 30 giây | 0:40 |
+| Làm nóng | Lunge Hold nông, mỗi chân | 2 × 15 giây | 0:40 |
+| Làm nóng | Pogo Jump thấp | 1 × 10 giây | 0:20 |
+| Nhanh | Pogo Jump | 3 × 10 giây, nghỉ 20 | 1:30 |
+| Nhanh | Skater Jump | 2 × 20 giây, nghỉ 30 | 1:40 |
+| Mạnh | Lunge Hold, xen kẽ hai chân | 4 × 30 giây, 15 giây đổi chân | 3:00 |
+| Mạnh | Wall Sit | 1 × 30 giây, nghỉ 30 | 1:00 |
+| Thả lỏng | Cossack Squat, chậm | 2 × 30 giây, nghỉ 15 | 1:30 |
 
 Tổng khoảng 10:20. Thứ tự cố định: bài nhanh khi còn tươi, bài mạnh sau, không bật nhảy khi đã mỏi. Làm nóng bằng chính các động tác ở biên độ nhỏ là thông lệ nghề, nên chưa cần clip mới.
 
-**Series "Chân vững 4 tuần":** 3 tập mỗi tuần, cách ngày. Tập A nghiêng về nhanh (bật cóc, bật ngang), tập B nghiêng về mạnh (tấn chùng, tựa tường), tập C tổng hợp (vòng 6 góc). Tuần 1 cấp Làm quen, tuần 2 và 3 cấp Chuẩn rồi tăng một thứ, tuần 4 nhẹ lại. Nhắc "không tập A hôm trước ngày đánh". Con số từng tuần chuyên gia viết khi lát 2 được duyệt. Tất cả là đề xuất từ tài liệu, chưa có huấn luyện viên thật xem.
+**Series "Chân vững 4 tuần":** 3 tập mỗi tuần, cách ngày. Tập A nghiêng về nhanh (Pogo Jump, bật ngang), tập B nghiêng về mạnh (Lunge Hold, tựa tường), tập C tổng hợp (Leg Circuit). Tuần 1 cấp Làm quen, tuần 2 và 3 cấp Chuẩn rồi tăng một thứ, tuần 4 nhẹ lại. Nhắc "không tập A hôm trước ngày đánh". Con số từng tuần chuyên gia viết khi lát 2 được duyệt. Tất cả là đề xuất từ tài liệu, chưa có huấn luyện viên thật xem.
 
 ## 3. Video trông thế nào (theo giây)
 Nguyên tắc: một video dọc chạy liền, người tập không phải chạm màn hình; vùng chân người mẫu luôn trống.
@@ -42,7 +42,7 @@ Nguyên tắc: một video dọc chạy liền, người tập không phải ch�
 | 0:00 bấm Bắt đầu | Người mẫu đã chuyển động; số 3-2-1 đè lên | Nhạc vào, "Three, two, one, go" |
 | Suốt buổi, trên cùng | **Thanh tiến độ chia đoạn**, mỗi đoạn là một chặng (như thanh story), đoạn đang tập chạy dần | |
 | Trong một hiệp | Vòng đếm giây của động tác (đã có), tên động tác, "2/4" | Nhạc đầy |
-| Nghỉ giữa hai hiệp cùng bài | Thẻ nghỉ (đã có); với tấn chùng: "Đổi chân" và hình đã lật | Nhạc dịu, chuông |
+| Nghỉ giữa hai hiệp cùng bài | Thẻ nghỉ (đã có); với Lunge Hold: "Đổi chân" và hình đã lật | Nhạc dịu, chuông |
 | Nghỉ khi **đổi sang bài khác** | Clip bài kế chạy sẵn phía sau, tên bài kế to, một dòng mẹo ("Tiếp đất êm, gối thẳng hàng") | Tiếng "vút" |
 | Đổi chặng (nóng → nhanh → mạnh → thả lỏng) | Tên chặng hiện 2 giây giữa màn hình | Nhạc đổi nấc |
 | Hết | Các đoạn đầy lần lượt; "5 động tác · 10 phút"; nút "Tập 2" và ngày nên tập | "Done" (đã có) |
@@ -55,7 +55,7 @@ Một thẻ lớn ở đầu tab Tập luyện: "Chân vững · 4 tuần · 12 
 ## 5. Làm theo ba lát
 | Lát | Người tập nhận được | Cần gì | Chấm thế nào |
 |---|---|---|---|
-| **1. Một tập** | "Chân vững · Tập 1" chạy liền 10 phút, thanh tiến độ chia đoạn, xem trước bài kế | Không cần clip mới, không cần credit. Trình tập đã biết đi qua nhiều động tác (vòng 6 góc); mở rộng để mỗi bước có liều và clip riêng. Chữ vi/en | Founder tập trọn một lần trên iPhone: có lúc nào phải chạm màn hình, có lúc nào không biết sắp làm gì không |
+| **1. Một tập** | "Chân vững · Tập 1" chạy liền 10 phút, thanh tiến độ chia đoạn, xem trước bài kế | Không cần clip mới, không cần credit. Trình tập đã biết đi qua nhiều động tác (Leg Circuit); mở rộng để mỗi bước có liều và clip riêng. Chữ vi/en | Founder tập trọn một lần trên iPhone: có lúc nào phải chạm màn hình, có lúc nào không biết sắp làm gì không |
 | **2. Cả series** | 12 tập, màn hình series, lưu tập đã xong trên máy, "Tập tiếp", ba cấp độ | Chuyên gia viết bảng 12 tập. Không cần máy chủ. Thêm sự kiện đo: bắt đầu tập, xong tập, tập thứ hai trong 7 ngày | Sau hai tuần có người dùng: bao nhiêu người xong tập 1, bao nhiêu sang tập 2 |
 | **3. Mở rộng** | Tập nhanh 3 phút; thẻ kết quả gửi được; series thứ hai (thân giữa, vai, bắp chân) | Clip mới cho bài mới: cần credit Kling | Chỉ làm khi lát 2 cho thấy có người tập tới tập 3 |
 

@@ -1,4 +1,4 @@
-# Đánh giá nội dung: trình tập bài Tấn chùng   2026-12-18
+# Đánh giá nội dung: trình tập bài Lunge Hold   2026-12-18
 
 Vai `workout-content-developer`. Xem từ 14 ảnh chụp máy ảo sáng nay (tiếng Việt), năm khung của clip gốc, và code âm thanh, rung. Tôi không nghe được nhạc và không tập thử: phần "nghe" và "cảm" là suy ra từ code.
 
@@ -32,7 +32,7 @@ Chưa xác định được trên máy thật (iPhone lúc này không kết n�
 3. Điện thoại đang phát nhạc từ app khác: khi đó app chủ động im nhạc của mình.
 
 ## Đề xuất, xếp theo tác động trên công sức
-Tất cả làm trên bài Tấn chùng trước, **không cần clip mới, không tốn credit**, trừ việc 7.
+Tất cả làm trên bài Lunge Hold trước, **không cần clip mới, không tốn credit**, trừ việc 7.
 
 | # | Việc | Giác quan | Cần gì | Vì sao tin |
 |---|---|---|---|---|
@@ -50,4 +50,4 @@ Không làm: tiếng thở, clip quay chậm (đã bị loại), calo và nhịp
 Nhạc nghe thế nào trên loa iPhone; nguyên nhân thật của việc không nghe nhạc; cảnh cắt cận có vỡ hình không; rung có gây khó chịu không. Tất cả phải thử trên máy thật.
 
 ## Xếp việc (product owner)
-Làm việc 1 đến 6 trên bài Tấn chùng **trước** tập mẫu của series (spec 17), vì series dùng lại chính trình tập này: trình tập chán thì 10 phút liền càng chán. Founder tập thử một lần trên iPhone, thấy đạt mới nhân ra các bài khác và dựng tập mẫu. Việc 7 chờ quyết định về credit.
+Làm việc 1 đến 6 trên bài Lunge Hold **trước** tập mẫu của series (spec 17), vì series dùng lại chính trình tập này: trình tập chán thì 10 phút liền càng chán. Founder tập thử một lần trên iPhone, thấy đạt mới nhân ra các bài khác và dựng tập mẫu. Việc 7 chờ quyết định về credit.

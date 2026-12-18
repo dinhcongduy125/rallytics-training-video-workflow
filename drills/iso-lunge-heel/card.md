@@ -1,7 +1,7 @@
-# Phiếu bài tập: Tấn chùng giữ yên, nhón gót   (bước 1, chờ founder duyệt)
+# Phiếu bài tập: Lunge Hold (giữ thấp, nhón gót)   (bước 1, HLV đã duyệt 2026-12-18)
 Vai `sport-conditioning-coach`, 2026-12-18. Đề xuất từ tài liệu, chưa có huấn luyện viên thật xem.
 
-**Mục đích:** đùi và gân gối chịu lực lâu ở đúng tư thế hãm bước chùng về lưới; bắp chân sâu giữ thăng bằng. Loại bài: giữ tĩnh.
+**Mục đích:** đùi và gân gối chịu lực lâu ở đúng tư thế hãm bước lunge về lưới; bắp chân sâu giữ thăng bằng. Loại bài: giữ tĩnh.
 
 **Một lần tập (một hiệp, một chân):**
 1. Đứng chân trước chân sau, hai bàn chân cách nhau rộng bằng hông, mũi chân cùng hướng thẳng. (1 giây)
@@ -16,13 +16,15 @@ Vai `sport-conditioning-coach`, 2026-12-18. Đề xuất từ tài liệu, chưa
 - D. Thân thẳng, hơi ngả trước, không gập người.
 - E. Cả hai bàn chân nằm **trong thảm** suốt clip.
 
-**Không được có:** nhấc mũi chân thay vì gót; gối trước vượt xa mũi chân kèm gót nhấc do mất thăng bằng; tay tì lên đùi; lên xuống theo nhịp như bài chùng động.
+**Lúc dễ sai nhất:** khi gót nhấc lên, thăng bằng khó nhất và gối dễ đổ vào trong. Chữ dẫn và cảnh cận phải nhắc đúng lúc này.
+
+**Không được có:** nhấc mũi chân thay vì gót; gối trước vượt xa mũi chân kèm gót nhấc do mất thăng bằng; tay tì lên đùi; lên xuống theo nhịp như bài lunge lên xuống.
 
 **Hai bên:** xen kẽ, bắt đầu chân không cầm vợt.
 
 | Cấp | Một hiệp | Số hiệp | Đổi chân | Khác |
 |---|---|---|---|---|
-| Làm quen | 20 giây | 4 (2 mỗi chân) | 15 giây | Không nhón gót, hạ nông hơn |
+| Làm quen | 20 giây | 4 (2 mỗi chân) | 15 giây | Không nhón gót, hạ nông (gối gập khoảng một nửa). Được vịn nhẹ một tay vào tường hoặc ghế |
 | Chuẩn | 30 giây | 6 (3 mỗi chân) | 15 giây | Nhón gót |
 | Nặng | 40 giây | 8 (4 mỗi chân) | 15 giây | Nhón gót, hạ sâu |
 

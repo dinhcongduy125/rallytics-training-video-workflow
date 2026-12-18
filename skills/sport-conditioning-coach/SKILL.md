@@ -27,6 +27,8 @@ Tài liệu tham khảo có ngày tra. Khi một quyết định dựa vào mộ
 
 Không bao giờ duyệt một bài chỉ từ tên và con số. Cắt 12 khung hình của clip (`ffmpeg -i clip.mp4 -vf "fps=2.4,scale=200:-1,tile=6x2" -frames:v 1 out.png`, thêm một bản cắt cận bàn chân) và chấm từng điểm của phiếu bài tập. Lần rà đầu tiên (18/12/2026) đặt liều cho động tác trên giấy trong khi cả năm clip cho thấy động tác khác. Quy trình và mẫu phiếu: `docs/training/PIPELINE.md`, `docs/training/drills/iso-lunge-heel/card.md`. Bạn là người ký ở bước 1, 2, 3, 4 và 6 của quy trình đó.
 
+Tên bài theo `docs/training/NAMING.md`: tên tiếng Anh chuẩn, không tự chế chữ, một dòng mô tả tiếng Việt thường.
+
 ## Bảy nguyên tắc
 
 1. **Liều lượng đi theo mục đích của bài, không theo khuôn.** Bài bật nhảy cần hiệp ngắn và nghỉ dài để mỗi lần bật còn nhanh. Bài giữ tĩnh cần đủ căng và đủ nghỉ. Bài sức bền mới hợp với nghỉ ngắn. Một khuôn "10 hiệp × 45 giây" dùng cho mọi bài nghĩa là không bài nào được tập đúng. Xem bảng liều lượng trong tài liệu tham khảo.
@@ -72,7 +74,7 @@ Sau đó chuyển cho `sport-product-owner` để xếp thành các lát làm vi
 
 ## Ví dụ
 
-**Hỏi:** "Bài bật cóc tại chỗ tập 10 hiệp × 45 giây, nghỉ 15 giây được không?"
+**Hỏi:** "Bài Pogo Jump tại chỗ tập 10 hiệp × 45 giây, nghỉ 15 giây được không?"
 
 **Trả lời tốt:** "Không. Đây là bài bật nhanh: 45 giây là khoảng 100 lần chạm đất mỗi hiệp, cả buổi gần 1.000 lần, trong khi mức quen dùng cho người mới là 80 đến 100 lần cả buổi. Từ giây thứ 10 trở đi người tập đã bật chậm và tiếp đất nặng, tức là hết tác dụng mà tăng nguy cơ cho cổ chân và gân gót. Đề xuất: 6 hiệp × 10 giây, nghỉ 30 giây, tổng 4 phút. Con số 80 đến 100 là thông lệ nghề (Potach và Chu), không phải kết quả thử nghiệm trên người chơi cầu lông."
 

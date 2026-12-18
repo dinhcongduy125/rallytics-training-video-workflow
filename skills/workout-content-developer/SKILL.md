@@ -38,7 +38,7 @@ Với từng khoảnh khắc (mở đầu, trong hiệp, cuối hiệp, nghỉ, 
 - **Không che người mẫu.** Chữ và hiệu ứng nằm ngoài vùng chân; người tập phải thấy trọn động tác.
 - **Không gian dối.** Không calo, nhịp tim, điểm số bịa. Phần thưởng là số thật: giây đã giữ, số tập đã xong.
 - **Giữ luật mượt của CLAUDE.md:** đổi tham số của cùng một view, không thay view; việc mỗi khung hình phải nhẹ. Tôn trọng Giảm chuyển động và chế độ tắt tiếng.
-- **Một bài thử trước** (Tấn chùng), founder tập trên iPhone rồi mới nhân ra.
+- **Một bài thử trước** (Lunge Hold), founder tập trên iPhone rồi mới nhân ra.
 
 ## Trả kết quả
 
